@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "serveratelier",
+	"version": "${version}",
+	"name": "ServerAtelier",
+	"description": "Official ServerAtelier mod.",
+	"authors": [
+		"Globox_Z",
+		"xR4YM0ND"
+	],
+	"contact": {
+		"homepage": "https://www.serveratelier.com/",
+		"sources": "https://github.com/ServerAtelier/serveratelier-mod",
+		"issues": "https://github.com/ServerAtelier/serveratelier-mod/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/serveratelier/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"net.serveratelier.ServerAtelier"
+		]
+	},
+	"mixins": [
+      "serveratelier.mixins.json"
+	],
+	"depends": {
+		"java": ">=21",
+		"minecraft": ">=${minecraft_version}",
+		"fabric-api": ">=${fabric_version}",
+		"fabricloader": ">=${loader_version}"
+	},
+	"suggests": {
+	}
+}
